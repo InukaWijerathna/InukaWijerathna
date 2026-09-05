@@ -54,9 +54,9 @@
   <img src="https://github-readme-stats-eight-theta.vercel.app/api?username=InukaWijerathna&show_icons=true&bg_color=0D1117&title_color=2986cc&text_color=C9D1D9&icon_color=2986cc&border_color=30363D&count_private=true" width="48%" alt="InukaWijerathna Stats" /> &ensp;&ensp;
   
 </p>
-
+<!-- 
 <div align="center">
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=inukawijerathna&bg_color=0d1117&color=2986cc&line=1f6feb&point=FFFFFF&hide_border=true" width="100%" alt="Activity Graph" />
 </div>
-
+-->
 </p> 
