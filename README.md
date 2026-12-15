@@ -1,4 +1,4 @@
-<h1 align="center">Computer Science undergraduate,&emsp;&emsp;&emsp;&emsp;<br>
+<h1 align="center">&emsp;&emsp;&emsp;&emsp;<br>
    &emsp;&emsp;&emsp;&emsp; Curious about how things work.</h1>
 </br>
 <p align="center">
